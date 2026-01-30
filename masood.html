@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    
+let students = ["Ali", "Ahmed", "Sara", "Usman", "Hina"];
+document.write("Students:", students);
+
+
+document.write("3rd Student:", students[2]);
+
+
+students.push("Bilal");
+document.write("After adding at end:", students);
+
+students.pop();
+document.write("After removing last:", students);
+
+
+students.unshift("Ayesha");
+document.write("After adding at beginning:", students);
+
+students.shift();
+document.write("After removing first:", students);
+
+
+document.write("Total students:", students.length);
+
+
+document.write("Index of Ahmed:", students.indexOf("Ahmed"));
+
+
+document.write("Sara exists:", students.includes("Sara"));
+
+
+
+
+    </script>
+</body>
+</html>
